@@ -7,4 +7,4 @@
    * [Build](build)
 * ### Modding (WIP)
 ## Documentation (WIP)
-   ###[Documentation](documentation)
+   * [Documentation](documentation)
