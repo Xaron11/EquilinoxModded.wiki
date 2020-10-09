@@ -1,3 +1,3 @@
 # [Home](home)
-# Getting Started
-### * [Requirements](requirements)
+## Getting Started
+* [Requirements](requirements)
