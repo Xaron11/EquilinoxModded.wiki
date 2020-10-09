@@ -1,5 +1,4 @@
-# [Home](home)
-## Getting Started
+### [Getting Started](home)
 * [Requirements](requirements)
 * [Setup](setup)
 * [Testing](testing)
