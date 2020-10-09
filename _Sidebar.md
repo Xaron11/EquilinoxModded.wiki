@@ -1,6 +1,7 @@
-# [Home](home)
-## Installation
-* [Requirements](requirements)
-* [Setup](setup)
-* [Testing](testing)
-* [Build](build)
+## [Home](home)
+## Getting Started
+* ### Installation
+   * [Requirements](requirements)
+   * [Setup](setup)
+   * [Testing](testing)
+   * [Build](build)
