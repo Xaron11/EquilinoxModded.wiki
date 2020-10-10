@@ -12,5 +12,6 @@
    * [EventHandler & InitializationEvent](EventHandler-&-InitializationEvent)
    * [BlueprintGen Class](BlueprintGen-Class)
    * [Blueprint Generation & Registration](Blueprint-Generation-&-Registration)
+   * [Resources](Resources)
 ## Documentation (WIP)
    * [Documentation](documentation)
