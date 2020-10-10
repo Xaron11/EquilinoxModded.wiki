@@ -14,6 +14,8 @@
       * [Blueprint Creation](Blueprint-Creation)
       * [Blueprint Generation & Registration](Blueprint-Generation-&-Registration)
    * [Shop Items](Shop-Items)
+   * [Compoennts](Components)
+   * [GameText](GameText)
    * [Resources](Resources)
 ## Documentation (WIP)
    * [Documentation](documentation)
