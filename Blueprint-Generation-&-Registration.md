@@ -14,3 +14,5 @@ _`BlueprintGenerator.generate(String file, BlueprintGen blueprintGen)`_
 _`GameRegistry.registerBlueprint(String registryName, Blueprint blueprint)`_
 
 ![](https://i.imgur.com/Ib3x0Aj.png)
+
+And that's all you need to have your own entity loaded to the game.
