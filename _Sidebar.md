@@ -10,7 +10,7 @@
    * [Mod Constructor & Main Method](Mod-Constructor-&-Main-Method)
    * [Logger](Logger)
    * [EventHandler & InitializationEvent](EventHandler-&-InitializationEvent)
-   * [BlueprintGen Class](BlueprintGen-Class)
+   * [BlueprintGen Class](Blueprint-Creation)
    * [Blueprint Generation & Registration](Blueprint-Generation-&-Registration)
    * [Resources](Resources)
 ## Documentation (WIP)
