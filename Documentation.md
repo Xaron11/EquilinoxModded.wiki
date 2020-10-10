@@ -1,6 +1,6 @@
-Documentation of the framework is not done yet, but you can get _EquilinoxModded_ and try to work with **``com.xaron.equilinoxmodded.framework``** package. 
+Documentation of the framework is not done yet, but the _Getting Started_ section of this wiki has got some good information.
 
-You could also look at [ExampleMod Repository](https://github.com/Xaron11/EquilinoxModded-ExampleMod) for hints.
+You could also try to work with **``com.xaron.equilinoxmodded.framework``** package by yourself or look at [ExampleMod Repository](https://github.com/Xaron11/EquilinoxModded-ExampleMod) for a few examples.
 
 In a current version (v1.0.0) of the framework following features are available:
 * Creating custom plants
