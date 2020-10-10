@@ -4,4 +4,4 @@ _GameRegistry.registerShopItem(Shop shopCategory, String registryName)_
 
 ![](https://i.imgur.com/YkzmC3T.png)
 
-**Note**: An entity needs to have an **`InformationComponent`** added to be displayed in the shop.
+**Note**: An entity needs to have an **`InformationComponent`** added to be displayed in the shop. That component is explained [here](components).
