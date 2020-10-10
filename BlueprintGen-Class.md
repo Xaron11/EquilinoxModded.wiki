@@ -6,6 +6,8 @@ In the constructor of the extended class you can set a properties of that entity
 
 You can attach a 3D model to your entity using **`SubBlueprintGens`**. Entity can have multiple **`SubBlueprintGens`** added by returning an array of them in inherited `getSubBlueprints()` method. **`SubBlueprintGens`** are made by a **`ModelGenerator`** passing to `generate()` method a path to the entity's model files. You can get more information about mod resources [here](resources).
 
+_`ModelGenerator.generate(String modelFile)`_
+
 ![](https://i.imgur.com/7TZjCBO.png)
 
 Optionally you can also add components to your entity in `getComponents()` method. All components are located in the **`com.xaron.equilinoxmodded.framework.blueprintgen.components`** package.
