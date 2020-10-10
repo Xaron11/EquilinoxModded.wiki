@@ -4,4 +4,8 @@ To have an easy way of reading output of your code and help with debugging you c
 
 **Note 2:**  **`Logger`** class is located in the **`com.xaron.equilinoxmodded.utils`** package.
 
+_`new Logger(String messagePrefix)`_
+
+_`Logger.info(String message)`_
+
 ![](https://i.imgur.com/BqvYGL7.png)
