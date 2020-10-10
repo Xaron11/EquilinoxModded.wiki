@@ -6,4 +6,9 @@
 
 **Note:** All classes related to events (also all event types) are located in **`com.xaron.equilinoxmodded.framework.events`** package.
 
+@EventHandler
+public void methodName(Event event) {
+
+}
+
 ![](https://i.imgur.com/EAAfbsd.png)
