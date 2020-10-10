@@ -7,7 +7,7 @@
    * [Build](build)
 * ### Modding (WIP)
    * [Main Mod Class](Main-Mod-Class)
-   * [Mod Constructor & Main Method](Mod-Constructor-&-Main Method)
+   * [Mod Constructor & Main Method](Mod-Constructor-&-Main-Method)
    * [Logger](Logger)
    * [EventHandler & InitializationEvent](EventHandler-&-InitializationEvent)
    * [BlueprintGen Class](BlueprintGen-Class)
