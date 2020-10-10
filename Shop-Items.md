@@ -3,3 +3,5 @@ Adding entities to the shop is as simple as using `GameRegistry.registerShopItem
 _GameRegistry.registerShopItem(Shop shopCategory, String registryName)_
 
 ![](https://i.imgur.com/YkzmC3T.png)
+
+**Note**: An entity needs to have an **`InformationComponent`** added to be displayed in the shop.
